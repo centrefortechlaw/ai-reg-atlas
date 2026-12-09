@@ -33,6 +33,7 @@ data/jurisdictions.json    the coverage list shown on the map
 data/plates/<code>.json    one file per coded plate: Part A instruments and Part B synthesis
 data/atlas-register.csv    every instrument in one table, for cross-plate comparison (generated)
 tools/build.py             validates the plates and regenerates the data embedded in index.html
+CONTRIBUTING.md            how to contribute code and data
 ```
 ## Citing a plate
 
